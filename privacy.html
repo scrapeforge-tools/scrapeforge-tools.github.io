@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy - Multi-Retailer Review Extractor</title>
+  <meta name="description" content="How Multi-Retailer Review Extractor handles your data. Review data stays in your browser.">
+  <style>
+    :root {
+      --bg: #f5f7f6;
+      --surface: #ffffff;
+      --ink: #14262b;
+      --muted: #4d6168;
+      --line: #d5dedb;
+      --accent: #17655a;
+      --accent-soft: #e2f0ec;
+      --warn-soft: #fbf1dc;
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1a1d;
+        --surface: #16252a;
+        --ink: #e6efed;
+        --muted: #9db2b3;
+        --line: #2a3f44;
+        --accent: #6fd0bd;
+        --accent-soft: #163a36;
+        --warn-soft: #3b3220;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-padding-top: 16px; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+      font-size: 18px;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.9rem, 5vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      margin: 2.4em 0 0.4em;
+      font-size: 1.35rem;
+      line-height: 1.3;
+    }
+
+    p, li { max-width: 68ch; }
+    p { margin: 0.7em 0; }
+    ul { padding-left: 1.2em; }
+    li { margin: 0.35em 0; }
+
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      word-break: break-word;
+    }
+
+    .meta { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    .lead {
+      margin: 1.2em 0 1.6em;
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 8px 8px 0;
+      font-size: 1.05rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.5; min-width: 32rem; }
+    th, td { padding: 11px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    tr:last-child td { border-bottom: 0; }
+    th { font-weight: 700; background: color-mix(in srgb, var(--accent-soft) 60%, var(--surface)); }
+    td:first-child { font-weight: 600; width: 32%; }
+
+    .placeholder {
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--warn-soft);
+      font-size: 0.95rem;
+    }
+
+    footer { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+
+    @media (max-width: 480px) {
+      body { font-size: 17px; }
+      main { padding-top: 28px; }
+    }
+
+    @media print {
+      body { background: #fff; color: #000; font-size: 12pt; }
+      .table-wrap { border-color: #999; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Multi-Retailer Review Extractor (Chrome extension) &middot; Last updated December 7, 2026</p>
+
+    <p class="lead">Every review you extract is processed and saved on your own computer, inside your browser. We never receive your reviews, your product links, or your retailer account details. The only things that leave your browser are the page requests to the retailers you ask for and, if you use a paid plan, a license check.</p>
+
+    <h2 id="what-it-does">What the extension does</h2>
+    <p>Multi-Retailer Review Extractor reads public customer reviews from the Amazon, Target, and Walmart product pages that you list, and saves them as a CSV file that you download. It runs in the Chrome side panel.</p>
+
+    <h2 id="at-a-glance">Your data at a glance</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Data</th><th scope="col">Where it lives</th><th scope="col">Sent to the developer?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Extracted reviews and exported CSV files</td><td>Your browser's local storage, kept for 24 hours, then deleted automatically</td><td>No</td></tr>
+          <tr><td>Product links you upload or paste</td><td>The side panel, in memory, while you use it</td><td>No</td></tr>
+          <tr><td>Scan settings (pauses, review limit, slicing)</td><td>Your browser's local storage</td><td>No</td></tr>
+          <tr><td>Retailer sign-in</td><td>Your browser's own cookies for each retailer</td><td>No. We never see or store them.</td></tr>
+          <tr><td>License key, device ID, license instance ID, license status</td><td>Your browser's local storage</td><td>Only the key, device ID, and instance ID, to check the license (see below)</td></tr>
+          <tr><td>Daily run counter (today's date and a number)</td><td>Your browser's local storage and Chrome Sync storage</td><td>No</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="local">Data processed and stored on your device</h2>
+    <p>Reviews, product details, and the CSV files you export are built and stored locally using the browser's extension storage. Saved exports are removed after 24 hours, or sooner if you delete them in the Exports list. You can remove everything at any time by deleting exports in the panel or uninstalling the extension.</p>
+    <p>The Free plan counts how many extractions you start each day. That counter holds only a date and a number. It is saved in local storage and in Chrome's extension sync storage, so it is kept if you reinstall the extension. If Chrome Sync is turned on, Google syncs this small value across your signed-in browsers under its own privacy policy.</p>
+
+    <h2 id="outgoing">Connections the extension makes</h2>
+    <p>The extension connects only to these destinations:</p>
+    <ul>
+      <li><strong>Retailer websites:</strong> <code>amazon.com</code> (and the regional Amazon site that a product link belongs to), <code>target.com</code>, and <code>walmart.com</code>. These requests fetch the review pages for the products you listed, the same way your browser would. They use your browser's existing cookies for those sites, so a retailer may see them as coming from you. The retailer's own privacy policy applies to those requests.</li>
+      <li><strong>License verification service:</strong> <code>creem-license-verify.muzakichoirulanam.workers.dev</code>. It is contacted when you activate a license, about once every 72 hours while a license is active, and when you remove your license so that your device slot can be freed. If that last request cannot be sent, the extension keeps your license key and instance ID locally until it succeeds, for up to 30 days. Each request contains your license key, a random device name created by the extension, and the license instance ID returned when you activated. It contains no reviews, no product links, and no information about your retailer accounts. The service passes these values to our payment provider, Creem, to confirm the license is valid.</li>
+    </ul>
+    <p>When you click an upgrade button, the extension opens the Creem checkout page in a new browser tab. Payment details are entered on Creem's website and are handled by Creem. We do not see or store your card details.</p>
+    <p>As with any internet request, the hosting provider of the verification service (Cloudflare) and Creem can see technical details such as your IP address. We do not use them to identify you.</p>
+
+    <h2 id="not-collected">What we do not do</h2>
+    <ul>
+      <li>We do not collect, transmit, or store extracted reviews or product links on any server.</li>
+      <li>We do not collect retailer account names, passwords, cookies, or purchase history.</li>
+      <li>We do not use analytics, advertising, or tracking tools in the extension.</li>
+      <li>We do not sell or share user data, and we do not use it for credit, lending, or any purpose unrelated to the extension's single purpose.</li>
+      <li>We do not load or run remotely hosted code.</li>
+    </ul>
+
+    <h2 id="permissions">Why the extension asks for permissions</h2>
+    <ul>
+      <li><code>sidePanel</code>: shows the extension in Chrome's side panel.</li>
+      <li><code>storage</code> and <code>unlimitedStorage</code>: save your settings, license, daily counter, and the exports you can download again within 24 hours. Large review sets need more than the default space.</li>
+      <li><code>downloads</code>: saves the CSV file you ask for.</li>
+      <li><code>tabs</code>: opens a retailer page when it needs your attention (for example, a security check) and opens the checkout page when you choose to upgrade.</li>
+      <li>Website access to Amazon, Target, and Walmart: reads the review pages for the products you list. Access to the license verification service: checks your license.</li>
+    </ul>
+
+    <h2 id="control">Your choices</h2>
+    <ul>
+      <li>Delete any export, or all of them, from the Exports list in the panel.</li>
+      <li>Use <strong>Deactivate / Clear</strong> in Settings to remove your license from this browser and free its device slot.</li>
+      <li>Uninstall the extension to remove all data it stored locally.</li>
+    </ul>
+
+    <h2 id="children">Children</h2>
+    <p>The extension is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+
+    <h2 id="chrome-policy">Chrome Web Store User Data Policy</h2>
+    <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+    <h2 id="changes">Changes to this policy</h2>
+    <p>If this policy changes, we will update the date at the top of this page. If a change affects how your data is handled, we will also describe it in the extension's release notes.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p class="placeholder">Questions about this policy? Email <strong>[your-support-email@example.com]</strong>. Replace this line with your real contact address before publishing.</p>
+
+    <footer>Multi-Retailer Review Extractor is an independent tool. It is not affiliated with, endorsed by, or sponsored by Amazon, Target, Walmart, or Creem.</footer>
+  </main>
+</body>
+</html>
