@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy - Multi-Retailer Review Extractor</title>
   <meta name="description" content="How Multi-Retailer Review Extractor handles your data. Review data stays in your browser.">
+  <link rel="canonical" href="https://scrapeforge-tools.github.io/privacy.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317655a'/%3E%3Cpath d='M16 20h32M16 32h32M16 44h20' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
   <style>
     :root {
       --bg: #f5f7f6;
@@ -14,7 +16,6 @@
       --line: #d5dedb;
       --accent: #17655a;
       --accent-soft: #e2f0ec;
-      --warn-soft: #fbf1dc;
       color-scheme: light dark;
     }
 
@@ -27,7 +28,6 @@
         --line: #2a3f44;
         --accent: #6fd0bd;
         --accent-soft: #163a36;
-        --warn-soft: #3b3220;
       }
     }
 
@@ -104,14 +104,11 @@
     th { font-weight: 700; background: color-mix(in srgb, var(--accent-soft) 60%, var(--surface)); }
     td:first-child { font-weight: 600; width: 32%; }
 
-    .placeholder {
-      padding: 12px 14px;
-      border-radius: 8px;
-      background: var(--warn-soft);
-      font-size: 0.95rem;
-    }
+    .back { margin: 0 0 22px; font-size: 0.95rem; }
 
     footer { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+    footer ul { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 6px 20px; }
+    footer p { margin: 0.4em 0; }
 
     @media (max-width: 480px) {
       body { font-size: 17px; }
@@ -126,10 +123,12 @@
 </head>
 <body>
   <main>
+    <p class="back"><a href="https://scrapeforge-tools.github.io/">&larr; Back to the Multi-Retailer Review Extractor website</a></p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Multi-Retailer Review Extractor (Chrome extension) &middot; Last updated December 7, 2026</p>
+    <p class="meta">Multi-Retailer Review Extractor (Chrome extension) by ScrapeForge Tools &middot; Last updated December 7, 2026</p>
+    <p class="meta">This policy is published at <a href="https://scrapeforge-tools.github.io/privacy.html">scrapeforge-tools.github.io/privacy.html</a>.</p>
 
-    <p class="lead">Every review you extract is processed and saved on your own computer, inside your browser. We never receive your reviews, your product links, or your retailer account details. The only things that leave your browser are the page requests to the retailers you ask for and, if you use a paid plan, a license check.</p>
+    <p class="lead">Every review you extract is processed and saved on your own computer, inside your browser. We never receive your reviews, your product links, or your retailer account details. The only things that leave your browser are the page requests to the retailers you ask for and, if you use a paid plan, a license check. Buying a plan happens on the website of Creem, our payment provider and Merchant of Record, not inside the extension.</p>
 
     <h2 id="what-it-does">What the extension does</h2>
     <p>Multi-Retailer Review Extractor reads public customer reviews from the Amazon, Target, and Walmart product pages that you list, and saves them as a CSV file that you download. It runs in the Chrome side panel.</p>
@@ -147,6 +146,7 @@
           <tr><td>Retailer sign-in</td><td>Your browser's own cookies for each retailer</td><td>No. We never see or store them.</td></tr>
           <tr><td>License key, device ID, license instance ID, license status</td><td>Your browser's local storage</td><td>Only the key, device ID, and instance ID, to check the license (see below)</td></tr>
           <tr><td>Daily run counter (today's date and a number)</td><td>Your browser's local storage and Chrome Sync storage</td><td>No</td></tr>
+          <tr><td>Purchase details (your email address and order information)</td><td>Held by Creem, our payment provider and Merchant of Record</td><td>Shared with us by Creem only if you buy a plan (see Purchases and support)</td></tr>
         </tbody>
       </table>
     </div>
@@ -163,6 +163,10 @@
     </ul>
     <p>When you click an upgrade button, the extension opens the Creem checkout page in a new browser tab. Payment details are entered on Creem's website and are handled by Creem. We do not see or store your card details.</p>
     <p>As with any internet request, the hosting provider of the verification service (Cloudflare) and Creem can see technical details such as your IP address. We do not use them to identify you.</p>
+
+    <h2 id="purchases">Purchases and support</h2>
+    <p>Payments are processed by Creem, which acts as our Merchant of Record, on Creem's own website. Creem collects your payment details and sends us the information we need to serve you, such as your email address and order details. We use it only to deliver your license key, answer your support requests, and process refunds. We do not see or store your card details.</p>
+    <p>If you email us for support, we keep your message and our replies so we can help you. We do not use your email address for marketing or share it with anyone else, except as needed to process a payment or refund through Creem.</p>
 
     <h2 id="not-collected">What we do not do</h2>
     <ul>
@@ -199,9 +203,18 @@
     <p>If this policy changes, we will update the date at the top of this page. If a change affects how your data is handled, we will also describe it in the extension's release notes.</p>
 
     <h2 id="contact">Contact</h2>
-    <p class="placeholder">Questions about this policy? Email <strong>[your-support-email@example.com]</strong>. Replace this line with your real contact address before publishing.</p>
+    <p>Questions about this policy? Email <a href="mailto:scrapeforge.support@gmail.com">scrapeforge.support@gmail.com</a>.</p>
+    <p>Publisher: ScrapeForge Tools &middot; Website: <a href="https://scrapeforge-tools.github.io/">scrapeforge-tools.github.io</a></p>
 
-    <footer>Multi-Retailer Review Extractor is an independent tool. It is not affiliated with, endorsed by, or sponsored by Amazon, Target, Walmart, or Creem.</footer>
+    <footer>
+      <ul aria-label="Footer">
+        <li><a href="https://scrapeforge-tools.github.io/">Home</a></li>
+        <li><a href="https://scrapeforge-tools.github.io/#terms">Terms of Service</a></li>
+        <li><a href="https://scrapeforge-tools.github.io/#refund">Refund Policy</a></li>
+        <li><a href="mailto:scrapeforge.support@gmail.com">scrapeforge.support@gmail.com</a></li>
+      </ul>
+      <p>&copy; 2026 ScrapeForge Tools. Multi-Retailer Review Extractor is an independent tool. It is not affiliated with, endorsed by, or sponsored by Amazon, Target, Walmart, or Creem.</p>
+    </footer>
   </main>
 </body>
 </html>
