@@ -1,0 +1,251 @@
+/* Page-specific styling. Shared colors, typography, buttons, and layout come from ../style.css. */
+.product-page { background: var(--bg); }
+
+/* Match the homepage header: light navigation over the dark hero. */
+.product-page .site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 10;
+  color: #fff;
+  background: transparent;
+  border-bottom: 1px solid rgba(255,255,255,.14);
+}
+.product-page .site-header .wrap { min-height: 76px; padding-block: 25px; }
+.product-page .brand { color: #fff; }
+.product-page .brand span { color: var(--mint); }
+.product-page .site-header nav a {
+  color: rgba(244,250,246,.78);
+}
+.product-page .site-header nav a:hover { color: #fff; }
+
+/* Keep the Home route, styled as part of the same navigation. */
+.product-page .site-header nav .nav-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  color: var(--mint);
+  background: transparent;
+  font-weight: 700;
+  transition: color .2s ease;
+}
+.product-page .site-header nav .nav-home:hover {
+  color: #fff;
+  background: transparent;
+}
+.product-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(76px, 9vw, 118px) clamp(68px, 8vw, 100px) !important;
+  color: #f5faf6;
+  background:
+    radial-gradient(ellipse at 86% 12%, rgba(86,154,119,.28), transparent 36%),
+    radial-gradient(ellipse at 4% 100%, rgba(49,122,98,.24), transparent 42%),
+    linear-gradient(125deg, #10241f 0%, #19392f 58%, #10241f 100%) !important;
+}
+.product-hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  opacity: .12;
+  background-image: radial-gradient(rgba(225,244,232,.7) .65px, transparent .65px);
+  background-size: 6px 6px;
+  mask-image: linear-gradient(120deg, #000, transparent 70%);
+}
+.product-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(360px, .96fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 82px);
+}
+.product-hero-copy { position: relative; z-index: 1; }
+.product-eyebrow { color: var(--mint); margin-bottom: 22px; }
+.product-hero h1 {
+  max-width: 720px;
+  color: #f5faf6;
+  font-size: clamp(2.8rem, 5.25vw, 4.8rem);
+}
+.product-hero h1 em { color: var(--mint); font-style: normal; }
+.product-hero .product-lead {
+  max-width: 600px;
+  margin: 24px 0 14px;
+  color: rgba(239,247,241,.83);
+  font-size: clamp(1.12rem, 1.7vw, 1.25rem);
+  line-height: 1.7;
+}
+.product-supporting-copy { max-width: 570px; color: rgba(226,239,230,.68); font-size: 1rem; }
+.product-hero-actions { margin-top: 28px; }
+.product-hero-actions .btn-primary { background: var(--mint); color: #15372d; box-shadow: none; }
+.product-hero-actions .btn-primary:hover { background: #d2edde; }
+.product-hero-actions .btn-ghost { border-color: rgba(236,246,239,.38); color: #f4faf5; background: rgba(255,255,255,.04); }
+.product-hero-actions .btn-ghost:hover { border-color: rgba(236,246,239,.72); background: rgba(255,255,255,.10); }
+.product-proof { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; color: rgba(237,245,239,.72); font-size: .9rem; }
+.product-proof span { display: inline-flex; align-items: center; gap: 9px; }
+.product-proof i { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px rgba(185,226,208,.10); }
+.product-demo-wrap { min-width: 0; }
+.product-demo {
+  isolation: isolate;
+  aspect-ratio: 16 / 10;
+  border: 1px solid rgba(234,248,238,.22);
+  border-radius: 18px;
+  background: #0b1713;
+  box-shadow: 0 28px 70px rgba(0,0,0,.30);
+  transform: rotate(1deg);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.product-demo:hover { transform: rotate(0) translateY(-4px); box-shadow: 0 34px 76px rgba(0,0,0,.36); }
+.product-demo .video-fill { object-fit: cover; }
+.demo-shade { position: absolute; z-index: 1; inset: 0; background: linear-gradient(180deg, rgba(8,20,16,.04), rgba(8,20,16,.34)); pointer-events: none; }
+.product-demo .video-play {
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 19px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 999px;
+  background: rgba(16,36,31,.86);
+  box-shadow: 0 8px 24px rgba(0,0,0,.22);
+  white-space: nowrap;
+  transition: background .2s ease, transform .2s ease;
+}
+.product-demo:hover .video-play { background: #287b68; transform: translateY(-2px); }
+.product-demo .video-play span { font-size: .72rem; }
+.demo-corner-label { position: absolute; z-index: 2; right: 16px; bottom: 14px; color: rgba(255,255,255,.78); font-size: .67rem; font-weight: 700; letter-spacing: .14em; }
+.demo-caption { margin: 18px 4px 0; color: rgba(232,243,235,.60); font-size: .88rem; text-align: center; }
+.retailer-strip { border-bottom: 1px solid var(--line); background: #fff; }
+.retailer-strip-inner { display: flex; min-height: 82px; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px 26px; }
+.retailer-strip-label { color: var(--muted); font-size: .9rem; }
+.retailer-strip strong { color: #30463c; font: 700 1rem "Bricolage Grotesque", sans-serif; }
+.retailer-strip i { width: 4px; height: 4px; border-radius: 50%; background: #a8b8ae; }
+.product-section { padding-block: clamp(68px, 8vw, 106px) !important; }
+.product-section-heading { align-items: flex-end; margin-bottom: 34px; }
+.product-section-heading h2 { max-width: 700px; }
+.product-section-heading .section-intro { max-width: 650px; }
+.steps-grid { counter-reset: none; }
+.steps-grid > * { position: relative; padding: 30px 26px 28px !important; }
+.step-number, .feature-index { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin-bottom: 19px; border: 1px solid #cfe0d5; border-radius: 10px; background: #edf4ef; color: var(--brand-dark); font: 700 .76rem "Bricolage Grotesque", sans-serif; }
+.steps-grid h3, .features-grid h3 { color: var(--ink); }
+.info-card p { color: var(--muted); }
+.info-card a { font-weight: 600; }
+.features-section { background: #eaf0eb; }
+.features-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.features-grid > * { padding: 25px 22px !important; }
+.features-grid .feature-index { width: auto; height: auto; min-width: 30px; padding-inline: 8px; border: 0; background: transparent; color: #729184; }
+.keyword-context { max-width: 850px; margin: 34px auto 0; color: var(--muted); text-align: center; }
+.keyword-context strong { color: var(--ink); }
+.pricing-section { background: #f7f9f6; }
+.pricing-grid { align-items: stretch; gap: 18px; }
+.pricing-grid .plan { padding: clamp(23px, 2.6vw, 32px) !important; border-radius: 18px; box-shadow: 0 16px 42px -34px rgba(19,48,39,.38); }
+.pricing-grid .plan.featured { position: relative; border: 1.5px solid var(--brand); box-shadow: 0 20px 48px -32px rgba(31,99,79,.42); }
+.plan h3 { font-size: 1.38rem !important; }
+.plan .price { display: flex; align-items: baseline; gap: 4px; }
+.plan .price strong { color: var(--ink); font: 700 clamp(2.7rem, 4vw, 3.3rem)/1 "Bricolage Grotesque", sans-serif; letter-spacing: -.05em; }
+.plan .price span { color: var(--muted); }
+.plan-description { min-height: 48px; color: var(--muted); font-size: .95rem; }
+.plan ul { margin: 10px 0 22px; list-style: none !important; }
+.plan li { position: relative; margin: 10px 0; padding-left: 25px; color: #40544a; }
+.plan li::before { position: absolute; left: 0; top: 0; color: var(--brand); content: "✓"; font-weight: 700; }
+.plan li.no::before { content: "–"; color: #9aa79f; }
+.plan .btn { width: 100%; margin-top: auto; }
+.plan-tag { background: var(--tint); color: var(--brand-dark); font-size: .78rem; font-weight: 700; letter-spacing: .02em; }
+.plan.featured .plan-tag { background: var(--brand); color: white; }
+.pricing-note { max-width: 850px; margin: 26px auto 0 !important; text-align: center; }
+.delivery-section { background: var(--surface-soft); }
+.delivery-layout { display: grid; grid-template-columns: .85fr 1.15fr; align-items: start; column-gap: clamp(34px, 7vw, 90px); }
+.delivery-intro h2, .faq-intro h2, .contact-copy h2 { max-width: 540px; }
+.delivery-intro .lede { max-width: 440px; margin-top: 19px; }
+.delivery-steps { display: grid; gap: 0; padding: 0 !important; list-style: none; counter-reset: delivery; }
+.delivery-steps li { position: relative; min-height: 70px; padding: 0 0 25px 54px; color: var(--muted); counter-increment: delivery; }
+.delivery-steps li::before { position: absolute; left: 0; top: -4px; display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid #cbded1; border-radius: 10px; background: #fff; color: var(--brand-dark); content: counter(delivery, decimal-leading-zero); font: 700 .72rem "Bricolage Grotesque", sans-serif; }
+.delivery-steps li strong { color: var(--ink); }
+.delivery-note { grid-column: 2; margin-top: 3px !important; }
+.faq-section { background: #fff; }
+.faq-layout { display: grid; grid-template-columns: .72fr 1.28fr; align-items: start; gap: clamp(34px, 7vw, 90px); }
+.faq-intro { position: sticky; top: 30px; }
+.faq-list details { max-width: none; margin: 0 0 10px; padding: 19px 22px; border-radius: 12px; box-shadow: none; }
+.faq-list summary { position: relative; padding-right: 28px; color: var(--ink); list-style: none; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { position: absolute; top: -2px; right: 0; color: var(--brand); content: "+"; font-size: 1.4rem; font-weight: 400; }
+.faq-list details[open] summary::after { content: "−"; }
+.faq-list details p { margin-top: 12px; color: var(--muted); }
+.legal-section { background: #f1f5f1; }
+.legal-wrap { display: grid; grid-template-columns: 1.12fr .88fr; align-items: start; gap: 26px; }
+.legal.legal-block { max-width: none; margin: 0; padding: clamp(25px, 4vw, 42px); border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+.legal-block h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); }
+.legal-block .eyebrow { margin-bottom: 12px; }
+.legal-block h3 { color: #2c4036; }
+.legal-block p, .legal-block li { color: var(--muted); }
+.refund-block { position: sticky; top: 25px; }
+.contact-section { background: #fff; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 40px; }
+.contact-copy .lede { max-width: 560px; margin-top: 18px; }
+.contact-card { max-width: none; margin: 0; padding: 30px !important; border-radius: 16px; background: #f7faf7; }
+.contact-label { margin: 0 0 5px; color: var(--muted); font-size: .88rem; font-weight: 600; }
+.contact-card .mail { color: var(--brand-dark); font: 700 clamp(1.1rem, 2vw, 1.5rem) "Bricolage Grotesque", sans-serif; overflow-wrap: anywhere; text-decoration: none; }
+.contact-card .mail:hover { text-decoration: underline; }
+.contact-meta { margin: 18px 0 0 !important; font-size: .88rem; }
+.product-footer .footer-top { align-items: center; }
+.product-footer .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+.product-page .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1); }
+.product-page .js .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 980px) {
+  .product-hero-grid { grid-template-columns: 1fr; gap: 42px; }
+  .product-hero-copy { max-width: 780px; }
+  .product-demo-wrap { width: min(100%, 760px); }
+  .product-demo { transform: none; }
+  .features-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .legal-wrap { grid-template-columns: 1fr; }
+  .refund-block { position: static; }
+}
+@media (max-width: 760px) {
+  .product-page .site-header .wrap { align-items: center; flex-direction: row; padding-block: 19px; }
+  .product-page .site-header nav { justify-content: flex-end; gap: 10px 16px; }
+  .product-page .site-header nav a { font-size: .9rem; }
+  .product-hero { padding-block: 145px 64px !important; }
+  .product-hero h1 { font-size: clamp(2.65rem, 10vw, 4.1rem); }
+  .product-proof { gap: 10px 16px; }
+  .retailer-strip-inner { justify-content: flex-start; min-height: 76px; gap: 10px 17px; }
+  .retailer-strip-label { flex-basis: 100%; padding-top: 13px; }
+  .retailer-strip-inner strong { padding-bottom: 13px; }
+  .retailer-strip-inner i { margin-bottom: 13px; }
+  .delivery-layout, .faq-layout, .contact-layout { grid-template-columns: 1fr; gap: 28px; }
+  .faq-intro { position: static; }
+  .delivery-note { grid-column: 1; }
+  .product-section-heading { align-items: flex-start; }
+}
+@media (max-width: 560px) {
+  .product-hero { padding-block: 145px 52px !important; }
+  .product-hero h1 { font-size: clamp(2.45rem, 11.5vw, 3.5rem); }
+  .product-hero .product-lead { margin-top: 19px; font-size: 1.08rem; }
+  .product-hero-actions { align-items: stretch; flex-direction: column; }
+  .product-hero-actions .btn { width: 100%; }
+  .product-proof { flex-direction: column; gap: 9px; margin-top: 24px; }
+  .product-demo .video-play { padding: 10px 14px; font-size: .88rem; }
+  .demo-corner-label { right: 10px; bottom: 9px; font-size: .56rem; }
+  .demo-caption { margin-top: 12px; }
+  .product-section { padding-block: 60px !important; }
+  .features-grid { grid-template-columns: 1fr; }
+  .steps-grid > *, .features-grid > * { padding: 23px 21px !important; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .pricing-grid .plan { padding: 25px !important; }
+  .legal.legal-block { padding: 24px 21px; }
+  .contact-card { padding: 24px 21px !important; }
+  .product-footer .footer-top { align-items: flex-start; }
+  .product-footer .footer-top nav { align-items: flex-start; flex-direction: column; gap: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-demo, .product-demo .video-play { transition: none !important; }
+  .product-demo:hover { transform: none; }
+}
+
+/* Standalone legal-page links in the product page. */
+.legal-card-link { margin-top: 14px; align-self: flex-start; }
+.legal-block p { margin-bottom: 12px; }
+.refund-block { position: static; }

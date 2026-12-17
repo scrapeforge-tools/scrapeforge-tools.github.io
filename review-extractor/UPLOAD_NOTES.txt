@@ -1,0 +1,19 @@
+UPLOAD NOTES
+
+Upload these three files into the existing server folder:
+
+/review-extractor/index.html
+/review-extractor/review-extractor.css
+/review-extractor/review-extractor.js
+
+Keep these shared root files from the homepage redesign:
+
+/style.css
+/script.js
+
+Keep all existing root files and the Chrome extension listing unchanged.
+
+The page canonical URL and Open Graph URL are set to:
+https://scrapeforge-tools.store/review-extractor
+
+The host may normalize a directory URL to a trailing slash depending on its routing configuration. The requested no-trailing-slash URL is retained in the page metadata.
