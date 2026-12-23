@@ -17,6 +17,7 @@
     const player = document.createElement('div');
     player.className = 'hero-media product-demo';
     player.append(frame);
+    link.closest('.product-demo-wrap')?.classList.add('is-playing');
     link.replaceWith(player);
   });
 })();
