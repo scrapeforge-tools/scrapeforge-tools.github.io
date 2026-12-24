@@ -1,6 +1,40 @@
 (() => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+  function initMobileNavigation() {
+    const toggles = [...document.querySelectorAll('.menu-toggle')];
+    toggles.forEach((toggle) => {
+      const navigation = document.getElementById(toggle.getAttribute('aria-controls'));
+      if (!navigation) return;
+
+      const close = () => {
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open menu');
+        navigation.classList.remove('mobile-nav-open');
+      };
+      const open = () => {
+        toggle.setAttribute('aria-expanded', 'true');
+        toggle.setAttribute('aria-label', 'Close menu');
+        navigation.classList.add('mobile-nav-open');
+      };
+
+      toggle.addEventListener('click', () => {
+        toggle.getAttribute('aria-expanded') === 'true' ? close() : open();
+      });
+      navigation.addEventListener('click', (event) => {
+        if (event.target.closest('a')) close();
+      });
+      document.addEventListener('click', (event) => {
+        if (!navigation.contains(event.target) && !toggle.contains(event.target)) close();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          close();
+          toggle.focus();
+        }
+      });
+    });
+  }
   function initReveal() {
     const items = document.querySelectorAll('.reveal');
     if (!items.length) return;
@@ -156,6 +190,7 @@
     reduceMotion.addEventListener?.('change', () => updates.forEach((update) => update()));
   }
 
+  initMobileNavigation();
   initReveal();
   initNetworks();
 })();

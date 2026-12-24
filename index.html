@@ -25,9 +25,11 @@
 <header class="site-header">
 <div class="wrap">
 <a aria-label="ScrapeForge Tools home" class="brand" href="/">ScrapeForge<span>Tools</span></a>
-<nav aria-label="Main navigation">
+<button aria-controls="home-navigation" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button"><span></span><span></span><span></span></button>
+<nav aria-label="Main navigation" id="home-navigation">
 <a href="#tools">Tools</a>
 <a href="#about">About</a>
+<a href="./blog/">Blog</a>
 <a href="mailto:scrapeforge.support@gmail.com">Support</a>
 </nav>
 </div>
@@ -37,7 +39,7 @@
 <canvas aria-hidden="true" class="network-canvas"></canvas>
 <div class="wrap hero-content">
 <div class="hero-copy">
-<p class="eyebrow hero-eyebrow"><span></span> Browser tools by ScrapeForge</p>
+<p class="eyebrow hero-eyebrow">Browser tools by ScrapeForge</p>
 <h1 id="hero-title">Less busywork.<br/><em>More useful data.</em></h1>
 <p class="lead hero-lead">Practical web scraping tools and Chrome extensions for the repetitive parts of working online. Collect what you need, keep it organised, and get on with the work that matters.</p>
 <div class="tool-actions hero-actions">
@@ -45,12 +47,11 @@
 <a class="btn btn-ghost" href="./review-extractor/">See Review Extractor</a>
 </div>
 <div aria-label="Product highlights" class="hero-proof">
-<span><i aria-hidden="true"></i> Runs in Chrome</span>
-<span><i aria-hidden="true"></i> Free plan available</span>
-<span><i aria-hidden="true"></i> No API setup</span>
+<span> Runs in Chrome</span>
+<span> Free plan available</span>
+<span> No API setup</span>
 </div>
 </div>
-<a class="scroll-cue" href="#tools"><span>01</span> Explore below <b aria-hidden="true">&darr;</b></a>
 </div>
 </section>
 <section aria-labelledby="tools-title" class="catalog" id="tools" data-network-scene>
@@ -58,11 +59,11 @@
 <div class="wrap">
 <div class="section-heading reveal">
 <div>
-<p class="eyebrow"><span></span> The toolkit</p>
+<p class="eyebrow">The toolkit</p>
 <h2 id="tools-title">Small tools. Less repetitive work.</h2>
 <p class="section-intro">Straightforward browser tools built to solve specific, everyday problems.</p>
 </div>
-<span class="catalog-count">01 <i>/</i> AVAILABLE TOOL</span>
+
 </div>
 <div class="tool-grid">
 <!-- TOOL CARD: copy this article to add another product. -->
@@ -89,7 +90,6 @@
 <span class="visual-caption">A cleaner way to collect product feedback</span>
 </div>
 <div class="tool-card-body">
-<p class="card-kicker">DATA EXTRACTION <span>01</span></p>
 <h3>Multi-Retailer Review Extractor</h3>
 <p>Collect customer reviews from Amazon, Target, and Walmart, then export them to a spreadsheet-ready CSV. No ScrapeForge account or API key needed.</p>
 <ul aria-label="Product features" class="tool-tags">
@@ -110,7 +110,7 @@
 <canvas aria-hidden="true" class="network-canvas"></canvas>
 <div class="wrap about-grid reveal">
 <div>
-<p class="eyebrow"><span></span> The idea behind ScrapeForge</p>
+<p class="eyebrow">The idea behind ScrapeForge</p>
 <h2>Built for the boring bits of working online.</h2>
 </div>
 <div class="about-copy">
@@ -121,20 +121,22 @@
 </section>
 </main>
 <footer class="site-footer">
-<div class="wrap footer-top">
-<a class="brand footer-brand" href="/">ScrapeForge<span>Tools</span></a>
-<nav aria-label="Footer navigation">
-<a href="./privacy.html">Privacy Policy</a>
-<a href="./terms.html">Terms of Service</a>
-<a href="./refund.html">Refund Policy</a>
-<a href="https://www.youtube.com/@ScrapeForgeTools" rel="noopener noreferrer" target="_blank">YouTube</a>
-<a href="mailto:scrapeforge.support@gmail.com">Contact</a>
-</nav>
-</div>
-<div class="wrap footer-bottom">
-<p>&copy; 2026 ScrapeForge Tools. All rights reserved.</p>
-<p>Independent tools for better browser workflows.</p>
-</div>
+  <div class="wrap footer-top">
+    <a class="brand footer-brand" href="/" aria-label="ScrapeForge Tools home">ScrapeForge<span>Tools</span></a>
+    <nav aria-label="Footer navigation">
+      <a href="/review-extractor/">Review Extractor</a>
+      <a href="/blog/">Blog</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/refund.html">Refund Policy</a>
+      <a href="https://www.youtube.com/@ScrapeForgeTools" rel="noopener noreferrer" target="_blank">YouTube</a>
+      <a href="mailto:scrapeforge.support@gmail.com">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 ScrapeForge Tools. All rights reserved.</p>
+    <p>Independent tools. Not affiliated with Amazon, Target, Walmart, or Creem. Payments are processed by Creem, Merchant of Record.</p>
+  </div>
 </footer>
 </body>
 </html>

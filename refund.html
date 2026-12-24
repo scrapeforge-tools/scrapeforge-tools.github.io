@@ -17,15 +17,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./legal.css">
+  <script defer src="./script.js"></script>
 </head>
 <body class="legal-page">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/" aria-label="ScrapeForge Tools home">ScrapeForge<span>Tools</span></a>
-      <nav aria-label="Main navigation">
+      <button aria-controls="legal-navigation" aria-expanded="false" aria-label="Open menu" class="menu-toggle" type="button"><span></span><span></span><span></span></button>
+      <nav aria-label="Main navigation" id="legal-navigation">
         <a href="/">Home</a>
-        <a href="./review-extractor/">Review Extractor</a>
+        <a href="/review-extractor/">Review Extractor</a>
+        <a href="./blog/">Blog</a>
         <a href="mailto:scrapeforge.support@gmail.com">Support</a>
       </nav>
     </div>
@@ -33,7 +36,7 @@
   <main id="main">
     <section class="legal-hero" aria-labelledby="page-title">
       <div class="wrap">
-        <p class="eyebrow"><span></span> ScrapeForge Tools · Legal</p>
+        <p class="eyebrow">ScrapeForge Tools · Legal</p>
         <h1 id="page-title">Refund Policy</h1>
         <p class="legal-intro">Review the refund terms for Monthly Pro and Lifetime Pro purchases of Multi-Retailer Review Extractor.</p>
       </div>
@@ -42,16 +45,16 @@
       <div class="wrap">
         <article class="legal-document">
 <p class="updated">Last updated December 7, 2026</p>
-<h3>14-day refund</h3>
+<h2>14-day refund</h2>
 <p>If you are not satisfied, you can request a full refund within <strong>14 days of your purchase</strong> (the first payment, for Monthly Pro). Simply email us from the address you used at checkout. There is no need to explain your reasons.</p>
-<h3>Monthly Pro</h3>
+<h2>Monthly Pro</h2>
 <ul>
 <li>You can cancel at any time, and future charges stop. Pro stays active until the end of the paid period.</li>
 <li>Renewal payments are not refunded after the 14-day window, but if you were charged for a renewal you did not intend, contact us within 7 days of the charge and we will review it.</li>
 </ul>
-<h3>Lifetime Pro</h3>
+<h2>Lifetime Pro</h2>
 <p>Refundable within 14 days of purchase. After that, the purchase is final.</p>
-<h3>How refunds work</h3>
+<h2>How refunds work</h2>
 <ul>
 <li>Refunds go back to the original payment method through Creem. The time it takes to appear depends on your bank or card issuer.</li>
 <li>When a refund is issued, the license key is deactivated and the Extension returns to the Free plan.</li>
@@ -63,20 +66,22 @@
     </section>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-top">
-      <a class="brand footer-brand" href="/">ScrapeForge<span>Tools</span></a>
-      <nav aria-label="Footer navigation">
-        <a href="./privacy.html">Privacy Policy</a>
-        <a href="./terms.html">Terms of Service</a>
-        <a href="./refund.html">Refund Policy</a>
-        <a href="./review-extractor/">Review Extractor</a>
-        <a href="mailto:scrapeforge.support@gmail.com">Contact</a>
-      </nav>
-    </div>
-    <div class="wrap footer-bottom">
-      <p>© 2026 ScrapeForge Tools. All rights reserved.</p>
-      <p>Independent tools for better browser workflows.</p>
-    </div>
-  </footer>
+  <div class="wrap footer-top">
+    <a class="brand footer-brand" href="/" aria-label="ScrapeForge Tools home">ScrapeForge<span>Tools</span></a>
+    <nav aria-label="Footer navigation">
+      <a href="/review-extractor/">Review Extractor</a>
+      <a href="/blog/">Blog</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/refund.html">Refund Policy</a>
+      <a href="https://www.youtube.com/@ScrapeForgeTools" rel="noopener noreferrer" target="_blank">YouTube</a>
+      <a href="mailto:scrapeforge.support@gmail.com">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 ScrapeForge Tools. All rights reserved.</p>
+    <p>Independent tools. Not affiliated with Amazon, Target, Walmart, or Creem. Payments are processed by Creem, Merchant of Record.</p>
+  </div>
+</footer>
 </body>
 </html>
